@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing outer diamond / spark -->
+    <path
+        android:fillColor="#4D6BFE"
+        android:pathData="M54,24 C57,41 67,51 84,54 C67,57 57,67 54,84 C51,67 41,57 24,54 C41,51 51,41 54,24 Z" />
+    <!-- Inner core -->
+    <path
+        android:fillColor="#DCE4FF"
+        android:pathData="M54,40 C56,48 60,52 68,54 C60,56 56,60 54,68 C52,60 48,56 40,54 C48,52 52,48 54,40 Z" />
+    <!-- Accent dot -->
+    <path
+        android:fillColor="#7C9BFF"
+        android:pathData="M74,34A4,4 0 1,1 73.99,34z" />
+</vector>
