@@ -118,8 +118,7 @@ object DeepSeekClient {
                         else -> "خطأ (${response.code})"
                     }
 
-                    val details = if (apiMessage.isNotBlank()) "
-$apiMessage" else ""
+                    val details = if (apiMessage.isNotBlank()) "\n$apiMessage" else ""
                     DeepSeekResult(content = "$friendlyError$details", isError = true)
                 }
             }
